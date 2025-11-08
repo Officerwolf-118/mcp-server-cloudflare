@@ -17,7 +17,7 @@
 		"@repo/mcp-observability": "workspace:*",
 		"agents": "0.0.67",
 		"cloudflare": "4.2.0",
-		"hono": "4.7.6",
+		"hono": "4.10.3",
 		"toucan-js": "4.1.1",
 		"zod": "3.24.2"
 	},
